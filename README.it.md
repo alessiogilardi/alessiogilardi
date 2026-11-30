@@ -11,7 +11,7 @@ Nel tempo libero costruisco gli strumenti che mi servono per lavorare meglio con
 
 | Progetto | In breve | Stack |
 |---|---|---|
-| [guidami-ai-patente](https://github.com/alessiogilardi/guidami-ai-patente) | Guida alla patente B italiana basata sull'AI | HTML |
+| [guidami-ai-patente](https://github.com/alessiogilardi/guidami-ai-patente) | Guida alla patente B italiana basata sull'AI | Python |
 | [llm-chat-export-now](https://github.com/alessiogilardi/llm-chat-export-now) | Estensione Chrome per scaricare le chat con gli LLM | TypeScript |
 
 ### 🐍 Python
