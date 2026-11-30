@@ -11,7 +11,7 @@ In my spare time I build the tools I need to work better with **Claude Code**: p
 
 | Project | At a glance | Stack |
 |---|---|---|
-| [guidami-ai-patente](https://github.com/alessiogilardi/guidami-ai-patente) | AI-powered guide to the Italian B driving license | HTML |
+| [guidami-ai-patente](https://github.com/alessiogilardi/guidami-ai-patente) | AI-powered guide to the Italian B driving license | Python |
 | [llm-chat-export-now](https://github.com/alessiogilardi/llm-chat-export-now) | Chrome extension to download your LLM chats | TypeScript |
 
 ### 🐍 Python
