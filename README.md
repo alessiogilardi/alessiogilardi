@@ -1,36 +1,38 @@
-# Ciao, sono Alessio 👋
+🇬🇧 English | [🇮🇹 Italiano](README.it.md)
 
-**Data Engineer & AI Engineer**. Scrivo soprattutto in **Python** e lavoro tra pipeline di dati, **LLM** e agenti AI.
-Nel tempo libero costruisco gli strumenti che mi servono per lavorare meglio con **Claude Code**: plugin, skill, hook, status line. E li pubblico, perché magari servono anche a te.
+# Hi, I'm Alessio 👋
+
+**Data Engineer & AI Engineer**. I mostly write **Python** and work across data pipelines, **LLMs** and AI agents.
+In my spare time I build the tools I need to work better with **Claude Code**: plugins, skills, hooks, status lines. And I publish them, because maybe you'll find them useful too.
 
 ---
 
 ### 🧠 AI & LLM
 
-| Progetto | Cosa fa | Stack |
+| Project | At a glance | Stack |
 |---|---|---|
-| [guidami-ai-patente](https://github.com/alessiogilardi/guidami-ai-patente) | Guida alla patente B italiana basata sull'AI | HTML |
-| [llm-chat-export-now](https://github.com/alessiogilardi/llm-chat-export-now) | Estensione Chrome per scaricare le chat con gli LLM | TypeScript |
+| [guidami-ai-patente](https://github.com/alessiogilardi/guidami-ai-patente) | AI-powered guide to the Italian B driving license | HTML |
+| [llm-chat-export-now](https://github.com/alessiogilardi/llm-chat-export-now) | Chrome extension to download your LLM chats | TypeScript |
 
 ### 🐍 Python
 
-| Progetto | Cosa fa | Stack |
+| Project | At a glance | Stack |
 |---|---|---|
-| [pywire](https://github.com/alessiogilardi/pywire) | Container di **Dependency Injection** minimale per Python 3.13+, ispirato a `@Component`/`@Autowired` di Spring. Supporta il lifecycle sync e async e si integra con FastAPI | Python |
-| [py-hooks](https://github.com/alessiogilardi/py-hooks) | Raccolta di hook utili per lo sviluppo Python | Shell |
-| [flowstep](https://github.com/alessiogilardi/flowstep) | Framework leggero e type-safe per costruire ed eseguire pipeline di dati sequenziali | Python |
+| [pywire](https://github.com/alessiogilardi/pywire) | Minimal **Dependency Injection** container for Python 3.13+, inspired by Spring's `@Component`/`@Autowired`. Supports sync and async lifecycles and integrates with FastAPI | Python |
+| [py-hooks](https://github.com/alessiogilardi/py-hooks) | A collection of useful hooks for Python development | Shell |
+| [flowstep](https://github.com/alessiogilardi/flowstep) | Lightweight, type-safe framework for building and running sequential data pipelines | Python |
 
 ### 🤖 Claude Code toolkit
 
-Strumenti che uso ogni giorno per estendere e controllare Claude Code.
+Tools I use every day to extend and control Claude Code.
 
-| Progetto | Cosa fa | Stack |
+| Project | At a glance | Stack |
 |---|---|---|
-| [claude-code-status-line](https://github.com/alessiogilardi/claude-code-status-line) | Status line con directory, branch git, modello, token, uso del contesto, cache hit rate e costo della sessione | Bash · PowerShell |
-| [claude-second-brain](https://github.com/alessiogilardi/claude-second-brain) | Una skill-framework che dà ai progetti Claude Code un "secondo cervello", cioè una memoria strutturata e persistente | Shell |
-| [ccprofile-switch-cli](https://github.com/alessiogilardi/ccprofile-switch-cli) | CLI per aggiungere, rimuovere e passare da un profilo Claude Code all'altro | PowerShell |
-| [claude-skills](https://github.com/alessiogilardi/claude-skills) | La mia raccolta di skill per Claude, scritte a mano | Python |
-| [claude-code-planner](https://github.com/alessiogilardi/claude-code-planner) | Plugin per lo **Spec-Driven Development**: trasforma un'idea vaga in una spec tracciata e ne ricava un piano di implementazione preciso | Python |
+| [claude-code-status-line](https://github.com/alessiogilardi/claude-code-status-line) | Status line showing directory, git branch, model, tokens, context usage, cache hit rate and session cost | Bash · PowerShell |
+| [claude-second-brain](https://github.com/alessiogilardi/claude-second-brain) | A skill framework that gives Claude Code projects a "second brain": a structured, persistent memory | Shell |
+| [ccprofile-switch-cli](https://github.com/alessiogilardi/ccprofile-switch-cli) | CLI to add, remove and switch between Claude Code profiles | PowerShell |
+| [claude-skills](https://github.com/alessiogilardi/claude-skills) | My hand-written collection of Claude skills | Python |
+| [claude-code-planner](https://github.com/alessiogilardi/claude-code-planner) | Plugin for **Spec-Driven Development**: turns a vague idea into a tracked spec and derives a precise implementation plan from it | Python |
 
 ### 🧰 Stack
 
@@ -43,15 +45,15 @@ Strumenti che uso ogni giorno per estendere e controllare Claude Code.
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
 <details>
-<summary>📦 Progetti precedenti (università, data analysis, security)</summary>
+<summary>📦 Previous projects (university, data analysis, security)</summary>
 
-- [heart-disease-data-analysis-project](https://github.com/alessiogilardi/heart-disease-data-analysis-project): analisi di dati sulle malattie cardiache (Jupyter)
+- [heart-disease-data-analysis-project](https://github.com/alessiogilardi/heart-disease-data-analysis-project): heart disease data analysis (Jupyter)
 - [TSDW-Project](https://github.com/alessiogilardi/TSDW-Project): Transactional Systems and Data Warehouse (JavaScript)
-- [time-based-blind-sql-injection](https://github.com/alessiogilardi/time-based-blind-sql-injection): scanner per SQL injection di tipo time-based blind (Python, ⭐ 11)
+- [time-based-blind-sql-injection](https://github.com/alessiogilardi/time-based-blind-sql-injection): time-based blind SQL injection scanner (Python, ⭐ 11)
 
 </details>
 
-### 📫 Contatti
+### 📫 Contact
 
-- 💼 [LinkedIn](www.linkedin.com/in/alessiogilardi)
+- 💼 [LinkedIn](https://www.linkedin.com/in/alessiogilardi)
 - ✉️ alessio.gilardi91@gmail.com
